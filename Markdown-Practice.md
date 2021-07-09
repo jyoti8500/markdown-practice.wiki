@@ -25,10 +25,10 @@ In this class, we are going to learn the following
 
 ## How to Create a Table in Markdown
 
-|S.NO|NAME|BATCH|MARKS
----|---|---|---
-|1|Jyoti|68|90
-|2|priya|68|87
+|S.NO|
+---|
+|1|
+|2|
 
 ## How to upload an Image
 ![wallpaper](https://github.com/jyoti8500/markdown-practice/blob/main/2.jpg)
